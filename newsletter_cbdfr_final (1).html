@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CBD.fr – –20% ce week-end 🌿 Offre exclusive abonnés</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:#e8e8e4;font-family:'Outfit',sans-serif;-webkit-font-smoothing:antialiased;}
+.wrapper{max-width:640px;margin:0 auto;background:#fff;}
+
+/* TOPBAR */
+.topbar{background:#2d6e29;color:#fff;text-align:center;padding:9px 16px;font-size:11.5px;font-weight:500;letter-spacing:.3px;line-height:1.5;}
+.topbar b{color:#b8f5a4;}
+
+/* HEADER */
+.header{background:#fff;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;border-bottom:2.5px solid #2d6e29;}
+.header-right{display:flex;flex-direction:column;align-items:flex-end;gap:2px;}
+.trust-stars{color:#f5a623;font-size:14px;letter-spacing:1px;}
+.trust-label{font-size:11px;color:#666;font-weight:500;}
+
+/* URGENCY BAR */
+.urgency-bar{background:#1a1a18;padding:10px 28px;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;}
+.urgency-label{color:#aaa;font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.5px;}
+.countdown{display:flex;gap:6px;align-items:center;}
+.countdown-unit{background:#2d2d2b;border:1px solid #3a3a38;border-radius:6px;padding:4px 8px;text-align:center;min-width:38px;}
+.countdown-num{font-size:18px;font-weight:700;color:#fff;line-height:1;display:block;}
+.countdown-sub{font-size:8px;color:#666;text-transform:uppercase;letter-spacing:.5px;}
+.countdown-sep{color:#555;font-size:18px;font-weight:300;}
+
+/* HERO */
+.hero{background:#f2f9f0;display:flex;min-height:300px;overflow:hidden;position:relative;}
+.hero-left{flex:1;padding:40px 28px 36px;display:flex;flex-direction:column;justify-content:center;z-index:2;}
+.hero-right{width:240px;min-width:240px;position:relative;overflow:hidden;}
+.hero-right img{width:100%;height:100%;object-fit:cover;object-position:center top;}
+.hero-right::after{content:'';position:absolute;left:0;top:0;bottom:0;width:60px;background:linear-gradient(to right,#f2f9f0,transparent);}
+.hero-tag{display:inline-block;background:#2d6e29;color:#fff;font-size:10px;font-weight:700;padding:4px 12px;border-radius:20px;letter-spacing:.5px;margin-bottom:14px;}
+.hero-title{font-size:34px;font-weight:800;color:#0f1f0d;line-height:1.12;letter-spacing:-1px;margin-bottom:10px;}
+.hero-title span{color:#2d6e29;}
+.hero-sub{font-size:13.5px;color:#4a6645;line-height:1.6;margin-bottom:22px;font-weight:400;max-width:290px;}
+.hero-code{background:#fff;border:2px dashed #2d6e29;border-radius:10px;padding:10px 16px;display:inline-flex;flex-direction:column;margin-bottom:18px;}
+.hero-code-label{font-size:9px;color:#999;text-transform:uppercase;letter-spacing:1px;font-weight:600;}
+.hero-code-value{font-size:22px;font-weight:800;color:#2d6e29;letter-spacing:3px;line-height:1.2;}
+.hero-code-desc{font-size:10px;color:#aaa;margin-top:1px;}
+.btn-hero{display:inline-block;background:#2d6e29;color:#fff;text-decoration:none;padding:13px 28px;font-size:14px;font-weight:700;border-radius:8px;letter-spacing:.2px;align-self:flex-start;}
+
+/* TRUST STRIP */
+.trust-strip{background:#fff;border-top:1px solid #e0ece0;border-bottom:1px solid #e0ece0;}
+.trust-items{display:flex;}
+.trust-item{flex:1;padding:13px 8px;text-align:center;border-right:1px solid #e8f0e8;}
+.trust-item:last-child{border-right:none;}
+.ti-icon{font-size:20px;line-height:1;margin-bottom:3px;}
+.ti-label{font-size:10.5px;font-weight:700;color:#2d6e29;display:block;line-height:1.2;}
+.ti-sub{font-size:9.5px;color:#999;}
+
+/* PROMO BANNER 2+1 */
+.promo-banner{background:linear-gradient(135deg,#1a4d17 0%,#2d6e29 50%,#3a8c35 100%);padding:22px 28px;display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.promo-banner-left .pb-eyebrow{font-size:9px;text-transform:uppercase;letter-spacing:2px;color:#7bc97a;font-weight:600;margin-bottom:4px;}
+.promo-banner-left .pb-title{font-size:26px;font-weight:800;color:#fff;line-height:1;letter-spacing:-1px;}
+.promo-banner-left .pb-title span{color:#b8f5a4;}
+.promo-banner-left .pb-sub{font-size:12px;color:#a8d8a4;margin-top:5px;font-weight:400;}
+.pb-btn{display:inline-block;background:#fff;color:#2d6e29;text-decoration:none;padding:11px 22px;font-size:12px;font-weight:700;border-radius:8px;white-space:nowrap;}
+
+/* SECTION TITLE */
+.section-title{padding:28px 28px 16px;display:flex;align-items:center;justify-content:space-between;}
+.section-title h2{font-size:20px;font-weight:700;color:#0f1a0e;letter-spacing:-.5px;}
+.section-title h2 span{color:#2d6e29;}
+.section-title a{font-size:12px;color:#2d6e29;text-decoration:none;font-weight:600;border-bottom:1.5px solid #2d6e29;padding-bottom:1px;}
+
+/* FEATURED CARD */
+.featured-wrap{padding:0 28px 24px;}
+.featured-card{border:2.5px solid #2d6e29;border-radius:14px;overflow:hidden;display:flex;background:#fff;}
+.fc-img{width:190px;min-width:190px;overflow:hidden;background:#f4fbf3;}
+.fc-img img{width:100%;height:100%;object-fit:cover;display:block;}
+.fc-body{flex:1;padding:22px 20px;}
+.fc-badge-row{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;}
+.fc-badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:10px;font-weight:700;}
+.fc-badge-green{background:#2d6e29;color:#fff;}
+.fc-badge-red{background:#e8410a;color:#fff;}
+.fc-name{font-size:17px;font-weight:700;color:#0f1a0e;line-height:1.25;margin-bottom:6px;}
+.fc-desc{font-size:12.5px;color:#666;line-height:1.55;margin-bottom:12px;}
+.fc-stars{color:#f5a623;font-size:12px;margin-bottom:10px;}
+.fc-stars span{font-size:11px;color:#999;margin-left:4px;}
+.fc-price{margin-bottom:14px;}
+.fc-price-old{font-size:13px;color:#ccc;text-decoration:line-through;display:block;margin-bottom:1px;}
+.fc-price-new{font-size:24px;font-weight:800;color:#e8410a;letter-spacing:-.5px;}
+.fc-price-code{font-size:10px;color:#888;font-weight:500;}
+.fc-btn{display:inline-block;background:#2d6e29;color:#fff;text-decoration:none;padding:11px 22px;font-size:12.5px;font-weight:700;border-radius:8px;}
+
+/* PRODUCT GRID */
+.grid-wrap{padding:0 28px 28px;}
+.product-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.pc{border:1.5px solid #e8ebe5;border-radius:12px;overflow:hidden;background:#fff;}
+.pc-img{height:170px;overflow:hidden;position:relative;background:#f7fdf5;}
+.pc-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s;}
+.pc-badge-tl{position:absolute;top:8px;left:8px;background:#2d6e29;color:#fff;font-size:9.5px;font-weight:700;padding:3px 8px;border-radius:12px;z-index:2;}
+.pc-badge-tr{position:absolute;top:8px;right:8px;font-size:9.5px;font-weight:700;padding:3px 8px;border-radius:12px;z-index:2;color:#fff;}
+.pc-badge-tr.red{background:#e8410a;}
+.pc-badge-tr.blue{background:#2d4eb8;}
+.pc-body{padding:13px 14px;}
+.pc-brand{font-size:9.5px;color:#bbb;font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px;}
+.pc-name{font-size:13px;font-weight:700;color:#0f1a0e;line-height:1.3;margin-bottom:7px;}
+.pc-tags{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:9px;}
+.pc-tag{font-size:9px;color:#2d6e29;background:#e8f5e2;padding:2px 7px;border-radius:10px;font-weight:600;}
+.pc-bottom{display:flex;align-items:flex-end;justify-content:space-between;}
+.pc-price-old{font-size:10.5px;color:#ccc;text-decoration:line-through;display:block;margin-bottom:1px;}
+.pc-price-new{font-size:15px;font-weight:800;color:#e8410a;}
+.pc-btn{background:#2d6e29;color:#fff;font-size:10px;font-weight:700;padding:7px 13px;border-radius:7px;text-decoration:none;white-space:nowrap;}
+
+/* EDITORIAL */
+.editorial{background:#0f1a0e;padding:0;overflow:hidden;}
+.editorial-img-banner{width:100%;height:200px;overflow:hidden;position:relative;}
+.editorial-img-banner img{width:100%;height:100%;object-fit:cover;object-position:center 30%;filter:brightness(.55);}
+.editorial-img-banner .editorial-overlay{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:24px 28px;background:linear-gradient(to top,rgba(15,26,14,.95) 0%,transparent 60%);}
+.editorial-overlay .ed-tag{font-size:9px;text-transform:uppercase;letter-spacing:2px;color:#7bc97a;font-weight:700;margin-bottom:6px;}
+.editorial-overlay h2{font-size:24px;font-weight:800;color:#fff;line-height:1.2;letter-spacing:-.5px;}
+.editorial-overlay h2 span{color:#7bc97a;}
+.editorial-body{padding:20px 28px 28px;}
+.editorial-body p{font-size:13.5px;color:#8ab085;line-height:1.7;margin-bottom:20px;}
+.steps{display:flex;flex-direction:column;gap:10px;margin-bottom:22px;}
+.step-row{display:flex;gap:12px;align-items:flex-start;}
+.step-n{width:24px;min-width:24px;height:24px;border-radius:50%;background:#2d6e29;color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px;}
+.step-t{font-size:13px;color:#8ab085;line-height:1.55;}
+.step-t b{color:#c8e8c0;font-weight:600;}
+.ed-btn{display:inline-block;background:#7bc97a;color:#0f1a0e;text-decoration:none;padding:12px 26px;font-size:13px;font-weight:700;border-radius:8px;}
+
+/* REVIEW */
+.review{background:#f7fdf5;padding:28px;border-top:1.5px solid #d4edd0;border-bottom:1.5px solid #d4edd0;}
+.review-head{display:flex;align-items:center;gap:12px;margin-bottom:14px;}
+.review-avatar{width:40px;height:40px;border-radius:50%;background:#2d6e29;color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.review-meta-name{font-size:13px;font-weight:700;color:#0f1a0e;}
+.review-meta-sub{font-size:11px;color:#aaa;}
+.verified-badge{display:inline-block;background:#e8f5e2;color:#2d6e29;font-size:9px;font-weight:700;padding:1px 7px;border-radius:10px;margin-left:5px;vertical-align:middle;}
+.review-stars{color:#f5a623;font-size:14px;letter-spacing:1px;margin-bottom:10px;}
+.review-text{font-size:14px;color:#2a3028;line-height:1.65;font-style:italic;}
+
+/* LOYALTY */
+.loyalty{background:#fff;padding:24px 28px;border-bottom:1px solid #eee;}
+.loyalty-inner{background:#f2f9f0;border:1.5px solid #c8e8c0;border-radius:12px;padding:20px 22px;display:flex;gap:16px;align-items:flex-start;}
+.loyalty-icon-wrap{width:44px;min-width:44px;height:44px;background:#2d6e29;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;}
+.loyalty-title{font-size:15px;font-weight:700;color:#0f1a0e;margin-bottom:4px;}
+.loyalty-desc{font-size:12.5px;color:#666;line-height:1.5;}
+.loyalty-cta{display:inline-block;margin-top:8px;font-size:11.5px;color:#2d6e29;font-weight:700;text-decoration:none;border-bottom:1.5px solid #2d6e29;}
+
+/* FOOTER */
+.footer{background:#141410;padding:26px 28px 24px;}
+.footer-logo-wrap{margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid #2a2a26;display:flex;align-items:center;justify-content:space-between;}
+.footer-social{display:flex;gap:8px;}
+.social-ico{width:28px;height:28px;background:#242420;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;color:#666;text-decoration:none;border:1px solid #333;}
+.footer-links{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:14px;}
+.footer-links a{font-size:10.5px;color:#666;text-decoration:none;font-weight:500;}
+.footer-links a:hover{color:#aaa;}
+.footer-legal{font-size:9.5px;color:#444;line-height:1.65;}
+.footer-legal a{color:#666;text-decoration:underline;}
+
+/* SPACER */
+.spacer{height:0;background:#fff;}
+
+/* RESPONSIVE */
+@media(max-width:500px){
+  .hero{flex-direction:column;}
+  .hero-right{width:100%;height:200px;min-width:unset;}
+  .hero-right::after{left:0;top:auto;bottom:0;right:0;width:auto;height:50px;background:linear-gradient(to bottom,transparent,#f2f9f0);}
+  .hero-left{padding:24px 20px 20px;}
+  .hero-title{font-size:26px;}
+  .featured-card{flex-direction:column;}
+  .fc-img{width:100%;min-width:unset;height:180px;}
+  .product-grid{grid-template-columns:1fr;}
+  .promo-banner{flex-direction:column;text-align:center;}
+  .trust-items{flex-wrap:wrap;}
+  .trust-item{min-width:50%;border-right:none;border-bottom:1px solid #e8f0e8;}
+  .trust-item:nth-child(2),.trust-item:nth-child(4){border-right:none;}
+  .trust-item:last-child{border-bottom:none;}
+  .countdown{gap:4px;}
+  .countdown-unit{min-width:32px;padding:4px 6px;}
+  .countdown-num{font-size:15px;}
+  .urgency-bar{gap:8px;}
+  .header,.urgency-bar,.section-title,.featured-wrap,.grid-wrap,.editorial-body,.review,.loyalty,.footer{padding-left:16px;padding-right:16px;}
+  .promo-banner{padding:18px 16px;}
+  .editorial-overlay{padding:16px 16px 20px;}
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+<!-- TOPBAR -->
+<div class="topbar">
+  🎁 <b>1 commande = 1 cadeau offert</b> &nbsp;·&nbsp; Livraison gratuite dès 50€ &nbsp;·&nbsp; Retrait en boutique dispo
+</div>
+
+<!-- HEADER -->
+<div class="header">
+  <img src="https://i.postimg.cc/tTfDxZTX/telechargement.png" alt="CBD.fr" style="height:46px;width:auto;display:block;">
+  <div class="header-right">
+    <div class="trust-stars">★★★★★</div>
+    <div class="trust-label">4,8/5 · +60 000 clients satisfaits</div>
+  </div>
+</div>
+
+<!-- URGENCY BAR -->
+<div class="urgency-bar">
+  <span class="urgency-label">⏳ Offre expire dans</span>
+  <div class="countdown">
+    <div class="countdown-unit">
+      <span class="countdown-num" id="h">47</span>
+      <span class="countdown-sub">heures</span>
+    </div>
+    <span class="countdown-sep">:</span>
+    <div class="countdown-unit">
+      <span class="countdown-num" id="m">32</span>
+      <span class="countdown-sub">min</span>
+    </div>
+    <span class="countdown-sep">:</span>
+    <div class="countdown-unit">
+      <span class="countdown-num" id="s">18</span>
+      <span class="countdown-sub">sec</span>
+    </div>
+  </div>
+  <span style="font-size:11px;color:#e8410a;font-weight:700;">Code PRINT20</span>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-left">
+    <span class="hero-tag">🌿 Offre Weekend Exclusif</span>
+    <h1 class="hero-title">Ce week-end,<br><span>–20%</span> sur<br>toute la boutique.</h1>
+    <p class="hero-sub">Fleurs, huiles, résines, gélules… Tout est concerné. Aucune exclusion. Juste votre code à copier-coller.</p>
+    <div class="hero-code">
+      <span class="hero-code-label">Votre code exclusif abonné</span>
+      <span class="hero-code-value">PRINT20</span>
+      <span class="hero-code-desc">Valable jusqu'au dimanche 13 avril 23h59 · Non cumulable</span>
+    </div>
+    <a href="https://www.cbd.fr/promotions" class="btn-hero">Profiter de l'offre →</a>
+  </div>
+  <div class="hero-right">
+    <img src="https://i.postimg.cc/MThbGCPV/super-boof-fleur-de-cbd-easy-weed.webp" alt="Fleur CBD Super Boof Easy Weed">
+  </div>
+</div>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="trust-items">
+    <div class="trust-item">
+      <div class="ti-icon">🔬</div>
+      <span class="ti-label">Certifié labo</span>
+      <span class="ti-sub">Analyses dispo</span>
+    </div>
+    <div class="trust-item">
+      <div class="ti-icon">🚚</div>
+      <span class="ti-label">Livraison 24/48h</span>
+      <span class="ti-sub">Offerte dès 50€</span>
+    </div>
+    <div class="trust-item">
+      <div class="ti-icon">🎁</div>
+      <span class="ti-label">Cadeau offert</span>
+      <span class="ti-sub">À chaque commande</span>
+    </div>
+    <div class="trust-item">
+      <div class="ti-icon">✅</div>
+      <span class="ti-label">100% légal</span>
+      <span class="ti-sub">THC &lt; 0,3%</span>
+    </div>
+  </div>
+</div>
+
+<!-- 2+1 GRATUIT BANNER -->
+<div class="promo-banner">
+  <div class="promo-banner-left">
+    <div class="pb-eyebrow">Offre permanente</div>
+    <div class="pb-title">2 achetés = <span>1 gratuit</span></div>
+    <div class="pb-sub">Sur toute la gamme fleurs &amp; résines · automatiquement appliqué</div>
+  </div>
+  <a href="https://www.cbd.fr/200cbd-gratuit" class="pb-btn">Voir les offres 2+1 →</a>
+</div>
+
+<!-- FEATURED PRODUCT -->
+<div class="section-title">
+  <h2>⭐ Le <span>Best-seller</span> du moment</h2>
+</div>
+<div class="featured-wrap">
+  <div class="featured-card">
+    <div class="fc-img">
+      <img src="https://i.postimg.cc/RFPybZ05/huile-de-cbd-5-a-50-full-spectrum-harvest-laboratoires.webp" alt="Huile CBD Full Spectrum Harvest Laboratoires">
+    </div>
+    <div class="fc-body">
+      <div class="fc-badge-row">
+        <span class="fc-badge fc-badge-green">🏆 #1 des ventes</span>
+        <span class="fc-badge fc-badge-red">–20% ce WE</span>
+      </div>
+      <div class="fc-name">Huile CBD Full Spectrum<br>Harvest Laboratoires</div>
+      <div class="fc-desc">Spectre complet · Extraction CO₂ · Chanvre bio · Disponible de 5% à 50% de CBD. La référence depuis 3 ans. L'effet entourage qu'on vous promet et qui existe vraiment.</div>
+      <div class="fc-stars">★★★★★ <span>4,9/5 · 1 284 avis vérifiés</span></div>
+      <div class="fc-price">
+        <span class="fc-price-old">64,90€</span>
+        <span class="fc-price-new">32,45€</span>
+        <span class="fc-price-code"> avec PRINT20 · vous économisez 32,45€</span>
+      </div>
+      <a href="https://www.cbd.fr/huile-cbd-full-spectrum/295-huile-de-cbd-5-a-50-full-spectrum-harvest-laboratoires" class="fc-btn">Choisir ma concentration →</a>
+    </div>
+  </div>
+</div>
+
+<!-- GRID PRODUITS -->
+<div class="section-title">
+  <h2>Sélection <span>Printemps</span></h2>
+  <a href="https://www.cbd.fr/promotions">Tout voir →</a>
+</div>
+<div class="grid-wrap">
+  <div class="product-grid">
+
+    <!-- Pré-roll -->
+    <div class="pc">
+      <div class="pc-img">
+        <span class="pc-badge-tl">CBD 28%</span>
+        <img src="https://i.postimg.cc/D0vf1ZYR/joints-pre-roules-cbd-infustick.webp" alt="Pré-roll CBD">
+      </div>
+      <div class="pc-body">
+        <div class="pc-brand">Easy Weed</div>
+        <div class="pc-name">Pré-roll Royal CBD 28%</div>
+        <div class="pc-tags"><span class="pc-tag">Indoor</span><span class="pc-tag">Prêt à l'emploi</span></div>
+        <div class="pc-bottom">
+          <div>
+            <span class="pc-price-new">19,90€</span>
+          </div>
+          <a href="https://www.cbd.fr/202pre-roll-joint" class="pc-btn">+ Panier</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Morocco Filter -->
+    <div class="pc">
+      <div class="pc-img">
+        <span class="pc-badge-tl">CBD 24%</span>
+        <span class="pc-badge-tr red">–50%</span>
+        <img src="https://i.postimg.cc/Zn835Cvj/hash-cbd-morocco-filter.webp" alt="Morocco Filter Résine CBD">
+      </div>
+      <div class="pc-body">
+        <div class="pc-brand">Ivory</div>
+        <div class="pc-name">Morocco Filter – Résine CBD</div>
+        <div class="pc-tags"><span class="pc-tag">🇫🇷 France</span><span class="pc-tag">Pollen</span></div>
+        <div class="pc-bottom">
+          <div>
+            <span class="pc-price-new">14,90€</span>
+          </div>
+          <a href="https://www.cbd.fr/resine-de-cbd/348-hash-cbd-morocco-filter" class="pc-btn">+ Panier</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pack Sommeil -->
+    <div class="pc">
+      <div class="pc-img">
+        <span class="pc-badge-tr blue">Nouveau</span>
+        <img src="https://i.postimg.cc/Dw92B5Mb/pack-sommeil-cbd.webp" alt="Pack Sommeil CBD">
+      </div>
+      <div class="pc-body">
+        <div class="pc-brand">Harvest Labo</div>
+        <div class="pc-name">Pack Sommeil CBD</div>
+        <div class="pc-tags"><span class="pc-tag">Sommeil</span><span class="pc-tag">–25%</span></div>
+        <div class="pc-bottom">
+          <div>
+            <span class="pc-price-old">79,70€</span>
+            <span class="pc-price-new">59,90€</span>
+          </div>
+          <a href="https://www.cbd.fr/pack-cbd/1355-pack-sommeil-cbd" class="pc-btn">+ Panier</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Triple 0 -->
+    <div class="pc">
+      <div class="pc-img">
+        <span class="pc-badge-tl">CBD 23%</span>
+        <img src="https://i.postimg.cc/kX7RyMb3/hash-cbd-triple-0-ivory.webp" alt="Triple 0 Résine CBD Ivory">
+      </div>
+      <div class="pc-body">
+        <div class="pc-brand">Ivory</div>
+        <div class="pc-name">Triple 0 – Résine CBD 23%</div>
+        <div class="pc-tags"><span class="pc-tag">🇨🇭 Suisse</span><span class="pc-tag">Premium</span></div>
+        <div class="pc-bottom">
+          <div>
+            <span class="pc-price-new">29,90€</span>
+          </div>
+          <a href="https://www.cbd.fr/resine-de-cbd/349-hash-cbd-triple-0-ivory" class="pc-btn">+ Panier</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- EDITORIAL -->
+<div class="editorial">
+  <div class="editorial-img-banner">
+    <img src="https://i.postimg.cc/MThbGCPV/super-boof-fleur-de-cbd-easy-weed.webp" alt="Fleur CBD">
+    <div class="editorial-overlay">
+      <div class="ed-tag">Conseil de la semaine</div>
+      <h2>Vous dormez <span>vraiment mal</span> ?<br>Voici le protocole.</h2>
+    </div>
+  </div>
+  <div class="editorial-body">
+    <p>Votre cortisol ne redescend pas assez vite le soir. Résultat : 45 minutes pour vous endormir, réveil à 3h, et un lendemain matin qui ressemble à un film d'horreur. Le CBD — bien dosé, bien choisi — agit exactement sur ça. Voici comment.</p>
+    <div class="steps">
+      <div class="step-row">
+        <div class="step-n">1</div>
+        <div class="step-t"><b>21h30 — Huile CBD Broad Spectrum + Valériane</b> · 2 à 3 gouttes sous la langue, maintenez 60 secondes. Le corps commence à basculer.</div>
+      </div>
+      <div class="step-row">
+        <div class="step-n">2</div>
+        <div class="step-t"><b>22h00 — Coupez les écrans.</b> Le CBD fait son travail si vous l'aidez. Pas de scroll Instagram. Sérieusement.</div>
+      </div>
+      <div class="step-row">
+        <div class="step-n">3</div>
+        <div class="step-t"><b>Option avancée — fleur CBD indica.</b> Pour ceux dont le cerveau décide de faire des heures sup jusqu'à minuit, une petite vaporisation de fleur indica clôt le dossier.</div>
+      </div>
+    </div>
+    <a href="https://www.cbd.fr/s/30/cbd-dormir-sommeil" class="ed-btn">Voir la sélection Sommeil →</a>
+  </div>
+</div>
+
+<!-- REVIEW -->
+<div class="review">
+  <div class="review-head">
+    <div class="review-avatar">SB</div>
+    <div>
+      <div class="review-meta-name">Sophie B. <span class="verified-badge">✓ Achat vérifié</span></div>
+      <div class="review-meta-sub">Cliente depuis 8 mois · Huile Full Spectrum Harvest</div>
+    </div>
+  </div>
+  <div class="review-stars">★★★★★</div>
+  <p class="review-text">"J'avais essayé deux autres boutiques en ligne avant CBD.fr. Franchement pas comparable. L'huile Full Spectrum 20% Harvest, dès la première semaine, j'ai senti la différence sur mon sommeil. Je me réveille moins, je décompresse mieux le soir. Et la livraison était là en 48h chrono."</p>
+</div>
+
+<!-- LOYALTY -->
+<div class="loyalty">
+  <div class="loyalty-inner">
+    <div class="loyalty-icon-wrap">🏆</div>
+    <div>
+      <div class="loyalty-title">Vos achats vous rapportent des points</div>
+      <div class="loyalty-desc">Chaque euro dépensé génère des points fidélité. Échangeables contre des remises, des produits gratuits, et un accès prioritaire aux nouveautés. Plus vous achetez, moins vous payez.</div>
+      <a href="https://www.cbd.fr/pages/fidelite-&-parrainage" class="loyalty-cta">Voir mon solde de points →</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="footer-logo-wrap">
+    <img src="https://i.postimg.cc/tTfDxZTX/telechargement.png" alt="CBD.fr" style="height:36px;width:auto;filter:brightness(0) invert(1);opacity:.7;">
+    <div class="footer-social">
+      <a href="#" class="social-ico">f</a>
+      <a href="#" class="social-ico">in</a>
+      <a href="#" class="social-ico">ig</a>
+    </div>
+  </div>
+  <div class="footer-links">
+    <a href="https://www.cbd.fr">Boutique</a>
+    <a href="https://www.cbd.fr/blog/">Blog CBD</a>
+    <a href="https://www.cbd.fr/faq">FAQ</a>
+    <a href="https://www.cbd.fr/nous-contacter-cbd">Contact</a>
+    <a href="https://www.cbd.fr/magasins">Nos boutiques</a>
+    <a href="#">Se désabonner</a>
+  </div>
+  <p class="footer-legal">
+    Vous recevez cet email parce que vous êtes inscrit(e) à la newsletter CBD.fr.<br>
+    CBD.fr SAS · 01 89 72 01 96 · contact@cbd.fr<br><br>
+    Les produits CBD.fr contiennent moins de 0,3% de THC et sont conformes à la législation européenne en vigueur. Ces produits ne sont pas des médicaments et ne se substituent pas à un traitement médical. Usage déconseillé aux femmes enceintes ou allaitantes et aux personnes sous traitement médical. Ne pas dépasser les doses recommandées.<br><br>
+    <a href="#">Se désabonner</a> · <a href="#">Gérer mes préférences</a> · <a href="#">Voir dans le navigateur</a> · <a href="#">Politique de confidentialité</a>
+  </p>
+</div>
+
+</div>
+
+<script>
+(function(){
+  var end = new Date().getTime() + (47*3600 + 32*60 + 18)*1000;
+  function tick(){
+    var now = new Date().getTime();
+    var diff = Math.max(0, end - now);
+    var h = Math.floor(diff/3600000);
+    var m = Math.floor((diff%3600000)/60000);
+    var s = Math.floor((diff%60000)/1000);
+    document.getElementById('h').textContent = String(h).padStart(2,'0');
+    document.getElementById('m').textContent = String(m).padStart(2,'0');
+    document.getElementById('s').textContent = String(s).padStart(2,'0');
+    if(diff>0) setTimeout(tick,1000);
+  }
+  tick();
+})();
+</script>
+
+</body>
+</html>
